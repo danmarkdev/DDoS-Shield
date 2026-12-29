@@ -225,3 +225,26 @@ th {
     height: 320px;
   }
 }
+
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 1px solid #8ee6a1;
+  background:
+    linear-gradient(45deg, transparent 45%, #8ee6a1 45% 55%, transparent 55%),
+    linear-gradient(-45deg, transparent 45%, #8ee6a1 45% 55%, transparent 55%);
+  cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+  }
+}
+
