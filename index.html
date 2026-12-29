@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DDoS Shield // drosalejos.vercel.app</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <h1>&gt;_ DDOS_SHIELD</h1>
+        <p class="muted">Attacker protection for <a href="https://drosalejos.vercel.app/">drosalejos.vercel.app</a></p>
+      </div>
+      <div class="status" id="status">
+        <strong id="verdict" role="status">CONNECTING</strong>
+      </div>
+    </header>
+
+    <div class="stats">
+        <div class="stat"><p>REQUESTS</p><strong id="total">0</strong><p>seen total</p></div>
+        <div class="stat"><p>ALLOWED</p><strong id="allowed" class="good">0</strong><p>passed limiter</p></div>
+        <div class="stat"><p>BLOCKED</p><strong id="blocked" class="bad">0</strong><p>rejected</p></div>
+        <div class="stat"><p>ATTACKERS NOW</p><strong id="active">0</strong><p>blocked now</p></div>
+      </div>
+
+    <div class="box toolbar">
+      <div>
+        <p class="muted" id="source">Live data from your portfolio</p>
+        <p id="detail">Waiting for data.</p>
+      </div>
+    </div>
+
+    <section class="box traffic">
+        <h2>TRAFFIC</h2>
+        <div id="chart" role="img" aria-label="Bar graph of allowed and blocked requests"></div>
+      <p class="legend"><span class="good">■ Allowed</span> <span class="bad">■ Blocked</span></p>
+      </section>
+
+    <section class="box log">
+        <div class="bar">
+          <h2>ATTACKERS</h2>
+          <input id="filter" type="search" placeholder="Search IP or status" aria-label="Search attackers">
+        </div>
+        <div class="table">
+          <table>
+            <thead><tr><th>TIME (PST)</th><th>IP ADDRESS</th><th>TARGET</th><th>DROPPED</th><th>STATUS</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
