@@ -12,13 +12,21 @@ danmark@dan.dev:~$ ./ddos-shield --status
 [ OK ] Dashboard ................. updates every 4s
 ```
 
-## `Features`
+## `$ cat features.txt`
 
 - **Live console:** requests, allowed, blocked, and attackers blocked now.
 - **Traffic graph:** allowed requests in green and blocked requests in red.
 - **Attacker list:** scrollable and searchable, with masked IP addresses.
 - **Auto block:** HTTP 429 for 30 seconds, doubling on repeat up to 10 minutes.
 - **Status badge:** `SECURE`, `UNDER ATTACK`, or `NOT CONNECTED`.
+
+## `$ python3 monitor.py`
+
+Watches the protected site from your terminal, prints an alert for every new attacker, and saves the history to `attackers.csv`. It needs Python 3 only, with no extra packages. It monitors and records, and does not block.
+
+```console
+danmark@dan.dev:~$ python3 monitor.py
+```
 
 ## `$ ./trace --request`
 
@@ -28,7 +36,7 @@ visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js 
                                                            └──> /api/shield ──> dashboard
 ```
 
-## `Built with`
+## `$ cat built_with.txt`
 
 <div align="center">
 
@@ -50,6 +58,10 @@ visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js 
     <td align="center">Vercel Firewall</td>
   </tr>
   <tr>
+    <td align="center">Terminal monitoring</td>
+    <td align="center">Python</td>
+  </tr>
+  <tr>
     <td align="center">Hosting</td>
     <td align="center">Vercel</td>
   </tr>
@@ -68,6 +80,7 @@ DDoS-Shield/
 ├── index.html          Dashboard page
 ├── style.css           Console design
 ├── script.js           Reads and displays the protection data
+├── monitor.py          Terminal alerts and attacker history
 └── README.md           Project documentation
 
 Portfolio/
