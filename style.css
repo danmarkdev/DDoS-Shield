@@ -248,3 +248,14 @@ input[type="search"]::-webkit-search-cancel-button {
   }
 }
 
+@media (max-width: 760px) {
+  #filter {
+    width: 185px;
+  }
+
+  input[type="search"]::-webkit-search-cancel-button {
+    width: 10px;
+    height: 10px;
+    border: 0;
+  }
+}
