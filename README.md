@@ -12,7 +12,7 @@ danmark@dan.dev:~$ ./ddos-shield --status
 [ OK ] Dashboard ................. updates every 4s
 ```
 
-## `$ cat features.txt`
+## `Features`
 
 - **Live console:** requests, allowed, blocked, and attackers blocked now.
 - **Traffic graph:** allowed requests in green and blocked requests in red.
@@ -28,7 +28,7 @@ visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js 
                                                            └──> /api/shield ──> dashboard
 ```
 
-## `$ cat built_with.txt`
+## `Built with`
 
 <div align="center">
 
@@ -73,21 +73,3 @@ DDoS-Shield/
 Portfolio/
 └── middleware.js       Detects and blocks request floods
 ```
-
-## `$ cat limitations.log`
-
-```console
-[WARN] Middleware counts are kept in memory and can reset or differ between servers.
-[WARN] Firewall blocks appear in the Vercel Firewall page, not in this dashboard.
-[WARN] No setup guarantees protection against every DDoS attack.
-```
-
-## `$ whoami`
-
-**Danmark Rosalejos** (Dan.Dev)
-
-- [LinkedIn](https://www.linkedin.com/in/danmark-rosalejos-2b89503b1/)
-- [GitHub](https://github.com/DanmarkDev)
-- [Discord](https://discord.com/users/886268388630990858)
-
-© Danmark Rosalejos. All rights reserved.
