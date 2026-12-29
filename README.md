@@ -1,6 +1,6 @@
 <h1 align="center"><code>&gt;_ DDOS_SHIELD</code></h1>
 
-<p align="center">Request flood protection and live monitoring for <b>Dan.Dev Portfolio</b>.</p>
+<p align="center">Request flood protection and live monitoring for <b>Portfolio</b>.</p>
 
 <p align="center"><b>Protected site:</b> <a href="https://drosalejos.vercel.app">drosalejos.vercel.app</a></p>
 
@@ -63,7 +63,7 @@ visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js 
   </tr>
   <tr>
     <td align="center">Hosting</td>
-    <td align="center">Vercel</td>
+    <td align="center">Github</td>
   </tr>
   <tr>
     <td align="center">Repository</td>
