@@ -12,7 +12,7 @@ danmark@dan.dev:~$ ./ddos-shield --status
 [ OK ] Dashboard ................. updates every 4s
 ```
 
-## `$ cat features.txt`
+<h1 align="center"><code>Features</code></h1>
 
 - **Live console:** requests, allowed, blocked, and attackers blocked now.
 - **Traffic graph:** allowed requests in green and blocked requests in red.
