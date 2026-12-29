@@ -1,8 +1,6 @@
 const $ = id => document.getElementById(id)
 const LIVE_URL = 'https://drosalejos.vercel.app/api/shield'
-const history = Array.from({ length: 30 }, () => [0, 0])
-let data = { inspected: 0, blocked: 0, attacks: [] }
-let previous = null
+let data = { inspected: 0, blocked: 0, attacks: [], history: [] }
 let connected = false
 
 function render() {
@@ -19,6 +17,8 @@ function render() {
   $('blocked').textContent = data.blocked
   $('active').textContent = active
 
+  const saved = data.history || []
+  const history = [...Array.from({ length: 30 - saved.length }, () => [0, 0]), ...saved]
   const peak = Math.max(10, ...history.map(([blocked, allowed]) => blocked + allowed))
   $('chart').replaceChildren(...history.map(values => {
     const column = document.createElement('div')
@@ -57,13 +57,7 @@ async function refresh() {
   try {
     const response = await fetch(LIVE_URL, { cache: 'no-store' })
     if (!response.ok) throw new Error()
-    const next = await response.json()
-    const blocked = previous ? Math.max(0, next.blocked - previous.blocked) : 0
-    const total = previous ? Math.max(0, next.inspected - previous.inspected) : 0
-    history.push([blocked, Math.max(0, total - blocked)])
-    history.shift()
-    previous = next
-    data = next
+    data = await response.json()
     connected = true
   } catch {
     connected = false
