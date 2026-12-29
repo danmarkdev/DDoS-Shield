@@ -259,3 +259,27 @@ input[type="search"]::-webkit-search-cancel-button {
     border: 0;
   }
 }
+
+#filter {
+  width: 185px;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  background:
+    linear-gradient(45deg, transparent 43%, #8ee6a1 43% 57%, transparent 57%),
+    linear-gradient(-45deg, transparent 43%, #8ee6a1 43% 57%, transparent 57%);
+  cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  header {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
