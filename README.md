@@ -62,10 +62,6 @@ visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js 
     <td align="center">Python</td>
   </tr>
   <tr>
-    <td align="center">Hosting</td>
-    <td align="center">Github</td>
-  </tr>
-  <tr>
     <td align="center">Repository</td>
     <td align="center">GitHub</td>
   </tr>
