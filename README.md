@@ -1,4 +1,4 @@
-<h1 align="center"><code>&gt;_ DDOS_SHIELD</code></h1>
+<h1 align="center"><code>DDOS SHIELD</code></h1>
 
 <p align="center">Request flood protection and live monitoring for <b>Portfolio</b>.</p>
 
@@ -36,14 +36,14 @@ visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js 
                                                            └──> /api/shield ──> dashboard
 ```
 
-## `$ cat built_with.txt`
+<h1 align="center"><code>Built With</code></h1>
 
 <div align="center">
 
 <table>
   <tr>
     <th width="330">Purpose</th>
-    <th width="416">Tool</th>
+    <th width="416">Tools</th>
   </tr>
   <tr>
     <td align="center">Structure, style, and logic</td>
@@ -69,10 +69,9 @@ visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js 
 
 </div>
 
-## `$ tree DDoS-Shield`
+<h1 align="center"><code>Project layout</code></h1>
 
-```text
-DDoS-Shield/
+```
 ├── index.html          Dashboard page
 ├── style.css           Console design
 ├── script.js           Reads and displays the protection data
