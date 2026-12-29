@@ -1,6 +1,7 @@
 import csv
 import json
 import os
+import sys
 import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -61,20 +62,27 @@ def record(history, attacks):
         save_history(history)
 
 
+def check(history):
+    try:
+        data = fetch_status()
+        record(history, data["attacks"])
+        color = RED if data["active"] else GREEN
+        state = "UNDER ATTACK" if data["active"] else "SECURE"
+        print(f"{color}[{stamp()}] {state} | requests {data['inspected']} | blocked {data['blocked']} | attackers {data['active']}{RESET}")
+    except (OSError, ValueError, KeyError) as error:
+        print(f"{YELLOW}[{stamp()}] NOT CONNECTED: {error}{RESET}")
+
+
 def main():
     history = load_history()
     print(">_ DDOS_SHIELD MONITOR")
     print(f"Watching {URL}")
+    if "--once" in sys.argv:
+        check(history)
+        return
     print(f"Saved attackers: {len(history)} | Press Ctrl+C to stop")
     while True:
-        try:
-            data = fetch_status()
-            record(history, data["attacks"])
-            color = RED if data["active"] else GREEN
-            state = "UNDER ATTACK" if data["active"] else "SECURE"
-            print(f"{color}[{stamp()}] {state} | requests {data['inspected']} | blocked {data['blocked']} | attackers {data['active']}{RESET}")
-        except (OSError, ValueError, KeyError) as error:
-            print(f"{YELLOW}[{stamp()}] NOT CONNECTED: {error}{RESET}")
+        check(history)
         time.sleep(INTERVAL)
 
 
