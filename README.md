@@ -20,7 +20,7 @@ danmark@dan.dev:~$ ./ddos-shield --status
 - **Auto block:** HTTP 429 for 30 seconds, doubling on repeat up to 10 minutes.
 - **Status badge:** `SECURE`, `UNDER ATTACK`, or `NOT CONNECTED`.
 
-## `$ python3 monitor.py`
+<h1 align="center"><code>Python Monitor</code></h1>
 
 Watches the protected site from your terminal, prints an alert for every new attacker, and saves the history to `attackers.csv`. It needs Python 3 only, with no extra packages. It monitors and records, and does not block.
 
@@ -28,7 +28,7 @@ Watches the protected site from your terminal, prints an alert for every new att
 danmark@dan.dev:~$ python3 monitor.py
 ```
 
-## `$ ./trace --request`
+<h1 align="center"><code>Trace Request</code></h1>
 
 ```console
 visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js ──> portfolio
