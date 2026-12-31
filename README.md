@@ -4,6 +4,10 @@
 
 <p align="center"><b>Protected site:</b> <a href="https://drosalejos.vercel.app">drosalejos.vercel.app</a></p>
 
+<p align="center"><b>Live dashboard:</b> <a href="https://danmarkdev.github.io/DDoS-Shield/">danmarkdev.github.io/DDoS-Shield</a></p>
+
+<p align="center"><img src="DDoSShield.png" width="800" alt="DDoS Shield dashboard"></p>
+
 ```console
 danmark@dan.dev:~$ ./ddos-shield --status
 [ OK ] Vercel DDoS Mitigation .... ACTIVE
@@ -58,6 +62,10 @@ visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js 
     <td align="center">Vercel Firewall</td>
   </tr>
   <tr>
+    <td align="center">Counters and attack history</td>
+    <td align="center">Supabase</td>
+  </tr>
+  <tr>
     <td align="center">Terminal monitoring</td>
     <td align="center">Python</td>
   </tr>
@@ -72,10 +80,12 @@ visitor ──> Vercel Mitigation ──> Vercel Firewall ──> middleware.js 
 <h1 align="center"><code>Project layout</code></h1>
 
 ```
+├── .github/workflows/monitor.yml    Scheduled monitoring
 ├── index.html          Dashboard page
 ├── style.css           Console design
 ├── script.js           Reads and displays the protection data
 ├── monitor.py          Terminal alerts and attacker history
+├── DDoSShield.png      Dashboard screenshot
 └── README.md           Project documentation
 
 Portfolio/
