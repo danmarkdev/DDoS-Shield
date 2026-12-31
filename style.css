@@ -297,3 +297,25 @@ footer {
   letter-spacing: 0.08em;
   color: #555;
 }
+
+@media (max-width: 760px) {
+  .log {
+    padding: 14px 10px;
+  }
+
+  #filter {
+    -webkit-appearance: none;
+    appearance: none;
+    border-radius: 0;
+    width: 200px;
+  }
+
+  table {
+    font-size: 10px;
+  }
+
+  th,
+  td {
+    padding: 7px 3px;
+  }
+}
