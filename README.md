@@ -2,11 +2,7 @@
 
 <p align="center">Request flood protection and live monitoring for <b>Portfolio</b>.</p>
 
-<p align="center"><b>Protected site:</b> <a href="https://drosalejos.vercel.app">drosalejos.vercel.app</a></p>
-
 <p align="center"><b>Live dashboard:</b> <a href="https://danmarkdev.github.io/DDoS-Shield/">danmarkdev.github.io/DDoS-Shield</a></p>
-
-<p align="center"><img src="DDoSShield.png" width="800" alt="DDoS Shield dashboard"></p>
 
 ```console
 danmark@dan.dev:~$ ./ddos-shield --status
